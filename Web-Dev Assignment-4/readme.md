@@ -27,4 +27,4 @@ given by the user.
 6. Press Enter and start the quiz.
 
 ## Author
-BCA (AI-DS) First Year Student - Nikhil Aggarwal
+BCA (AI-DS) First Year Student 
